@@ -1,0 +1,36 @@
+@import "tailwindcss" source("../");
+@import "highlight.js/styles/github-dark.css";
+@source "../../../node_modules/streamdown/dist/*.js";
+
+@theme {
+  --font-heading: 'Cormorant Garamond', Georgia, serif;
+  --font-ui: 'Syne', system-ui, sans-serif;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Syne', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  background-color: #0d0b09;
+  color: #f0e8d8;
+}
+
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: #161210; }
+::-webkit-scrollbar-thumb { background: #3a3228; border-radius: 2px; }
+::-webkit-scrollbar-thumb:hover { background: #b8832a; }
+
+code {
+  font-family: 'JetBrains Mono', Menlo, Consolas, monospace;
+}
+
+/* Streamdown prose overrides for dark theme */
+.prose { color: #9a8c7a; }
+.prose strong { color: #f0e8d8; }
+.prose code { color: #b8832a; background: #1c1814; padding: 0.1em 0.3em; border-radius: 3px; font-size: 0.85em; }
+.prose p { margin: 0.25em 0; }
+.prose ul, .prose ol { color: #9a8c7a; }
